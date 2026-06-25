@@ -1,0 +1,42 @@
+*{
+ margin:0;
+ paddin:0;
+box-sizing: border-box;
+}
+boby{
+line-height:17;
+display: flex;
+flex-direction:column;
+min-height:100vh;
+}
+header{
+  background:darkblue;
+color: white;
+padding:1rem;
+display: flex;
+justift-content:space-between;
+aling-items:center;
+ }
+nav ul{
+  list-style:none;
+display:flex;
+  gap:10px;
+}  
+main{
+display: flex;
+flex:1;
+gap:10px;
+}
+
+section{
+flex:1;
+background-color:lightblue;
+padding:10px;
+}
+
+aside{
+flex:1;
+background-color:lightblue;
+padding:10px;
+width:80%;
+}
